@@ -183,7 +183,7 @@ export const FACULTY = [
     id: 'aksel-seyahi',
     name: 'Prof. Dr. Aksel Seyahi',
     nameEn: 'Prof. Aksel Seyahi',
-    initials: 'AS',
+    photo: 'assets/faculty/aksel-seyahi.jpeg',
     role: 'faculty',
     // Course-page only: kept off the /faculty roster and homepage teaser.
     roster: false,
