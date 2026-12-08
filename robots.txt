@@ -9,4 +9,7 @@ Disallow: /api/
 # a <meta name="robots" content="noindex,follow"> so the forms stay out of the index
 # while their links are still followed.
 
+# A plain-text summary of the site for LLM crawlers and assistants:
+# https://sonoinjection.com/llms.txt
+
 Sitemap: https://sonoinjection.com/sitemap.xml
